@@ -48,7 +48,7 @@ Image-Steganography-App/
  ----- Installation-----
 
 1. Clone the repository:
-               git clone https://github.com/yourusername/Image-Steganography-App.git
+               git clone https://github.com/yourusername/Image-Steganography-App-.git
 2.Navigate to the project directory:
               cd Image-Steganography-App
 3.Install required dependencies:
@@ -73,6 +73,7 @@ Gmail App Password is required
 Enable 2-Step Verification in Gmail
 Do not use your real Gmail password
 Use a test Gmail account for security
+
 
 
 
